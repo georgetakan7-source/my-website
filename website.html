@@ -1,0 +1,165 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wiggins Secondary School | Excellence in Education</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #1a3a5f; /* School Blue */
+            color: white;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            position: relative;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            display: block;
+            transition: background 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #2c5282;
+        }
+
+        /* Dropdown Menu (The "More" Tab) */
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #ffffff;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+            border-radius: 0 0 5px 5px;
+        }
+
+        .dropdown-content a {
+            color: #333;
+            padding: 12px 16px;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+            color: #1a3a5f;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1523050335456-c38a89b7828e?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 0; }
+        .hero p { font-size: 1.2rem; }
+
+        /* Content Section */
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #1a3a5f;
+            color: white;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">WIGGINS SECONDARY</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Academics</a></li>
+            <li><a href="#">Admissions</a></li>
+            <li class="dropdown">
+                <a href="#">More ▼</a>
+                <div class="dropdown-content">
+                    <a href="#">Sports</a>
+                    <a href="#">Student Life</a>
+                    <a href="#">News & Events</a>
+                    <a href="#">Contact Us</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Welcome to Wiggins Secondary</h1>
+        <p>Empowering Minds, Shaping the Future.</p>
+    </header>
+
+    <div class="container">
+        <h2>About Our School</h2>
+        <p>At Wiggins Secondary School, we are dedicated to academic excellence, personal growth, and social responsibility. Our campus provides a supportive environment where students can thrive both in the classroom and through our extensive extracurricular programs.</p>
+        
+        <hr>
+
+        <h3>Latest Announcements</h3>
+        <ul>
+            <li><strong>March 1st:</strong> Parent-Teacher Conference.</li>
+            <li><strong>March 15th:</strong> Annual Science Fair.</li>
+            <li><strong>April 5th:</strong> Spring Sports Season begins!</li>
+        </ul>
+    </div>
+
+    <footer>
+        <p>© 2026 Wiggins Secondary School | 123 Education Ave. | contact as on 
+		0757463571</p>
+    </footer>
+
+</body>
+</html>
